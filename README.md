@@ -35,21 +35,4 @@ Mini sitio web de ejemplo que muestra **condicionales** (`if`, `elseif`, `else`,
    php -S localhost:8000
    ```
 3. Abre <http://localhost:8000> en tu navegador.
-
-> Nota: Las rutas de los enlaces asumen que el proyecto está en la raíz del virtual host. En 000webhost/InfinityFree suele ser `public_html/`. Sube todo el contenido de este proyecto a esa carpeta.
-
-## Publicación
-- **000webhost**: Crea sitio → Administrar sitio → Administrador de archivos → sube el contenido a `public_html/`.
-- **InfinityFree**: Crea cuenta → File Manager o FTP → sube a `htdocs/`.
-- Asegúrate de que tu `index.php` esté en la raíz pública.
-
-## GitHub
-1. Crea el repositorio (por ejemplo, `estructuras-php`).
-2. Sube los archivos.
-3. Añade este README y actualiza aquí los enlaces:
-   - Repositorio público: `https://github.com/tu_usuario/estructuras-php`
-   - Sitio publicado: `https://tu_usuario.000webhostapp.com`
-
 ---
-
-> Autor/Equipo: *(edita aquí tu nombre o equipo)*
